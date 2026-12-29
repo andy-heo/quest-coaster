@@ -1,0 +1,265 @@
+{
+ "format": "tour-lite/2",
+ "light": "f24b3984e1b26a11",
+ "sets": {
+  "lite": {
+   "core": "core.glb",
+   "spaces": [
+    {
+     "id": "lobby",
+     "file": "space-lobby.glb",
+     "triangles": 73283
+    },
+    {
+     "id": "hall",
+     "file": "space-hall.glb",
+     "triangles": 4502
+    },
+    {
+     "id": "office",
+     "file": "space-office.glb",
+     "triangles": 4913
+    },
+    {
+     "id": "room-01",
+     "file": "space-room-01.glb",
+     "triangles": 7266
+    },
+    {
+     "id": "room-02",
+     "file": "space-room-02.glb",
+     "triangles": 8354
+    },
+    {
+     "id": "room-03",
+     "file": "space-room-03.glb",
+     "triangles": 22160
+    },
+    {
+     "id": "room-04",
+     "file": "space-room-04.glb",
+     "triangles": 17938
+    },
+    {
+     "id": "base-camp",
+     "file": "space-base-camp.glb",
+     "triangles": 38740
+    }
+   ],
+   "pictures": [
+    "print-5",
+    "print-7",
+    "grain-grit",
+    "grain-weave",
+    "grain-board",
+    "print-6",
+    "print-4",
+    "print-1",
+    "tex-maple",
+    "tex-exit",
+    "grain-earth",
+    "cut-1",
+    "print-2",
+    "tex-peg",
+    "grain-paper",
+    "print-3",
+    "tex-slot",
+    "tex-floor",
+    "cut-2",
+    "grain-wood",
+    "grain-foliage",
+    "grain-plush",
+    "grain-fleece",
+    "grain-net",
+    "grain-leather",
+    "grain-bark"
+   ]
+  },
+  "hd": {
+   "core": "hd/core.glb",
+   "spaces": [
+    {
+     "id": "lobby",
+     "file": "hd/space-lobby.glb",
+     "triangles": 210401
+    },
+    {
+     "id": "hall",
+     "file": "hd/space-hall.glb",
+     "triangles": 10358
+    },
+    {
+     "id": "office",
+     "file": "hd/space-office.glb",
+     "triangles": 12468
+    },
+    {
+     "id": "room-01",
+     "file": "hd/space-room-01.glb",
+     "triangles": 21434
+    },
+    {
+     "id": "room-02",
+     "file": "hd/space-room-02.glb",
+     "triangles": 23863
+    },
+    {
+     "id": "room-03",
+     "file": "hd/space-room-03.glb",
+     "triangles": 64546
+    },
+    {
+     "id": "room-04",
+     "file": "hd/space-room-04.glb",
+     "triangles": 59244
+    },
+    {
+     "id": "base-camp",
+     "file": "hd/space-base-camp.glb",
+     "triangles": 111679
+    }
+   ],
+   "pictures": [
+    "print-5",
+    "print-7",
+    "grain-grit",
+    "grain-weave",
+    "grain-board",
+    "print-6",
+    "print-4",
+    "print-1",
+    "tex-maple",
+    "tex-exit",
+    "grain-earth",
+    "cut-1",
+    "tex-peg",
+    "grain-paper",
+    "print-3",
+    "tex-slot",
+    "print-2",
+    "tex-floor",
+    "cut-2",
+    "grain-wood",
+    "grain-foliage",
+    "grain-plush",
+    "grain-fleece",
+    "grain-net",
+    "grain-leather",
+    "grain-bark"
+   ]
+  }
+ },
+ "shown_staff": 9,
+ "files": {
+  "core.glb": {
+   "bytes": 1517368,
+   "gz": 1237506
+  },
+  "space-lobby.glb": {
+   "bytes": 1992200,
+   "gz": 869861
+  },
+  "space-hall.glb": {
+   "bytes": 89376,
+   "gz": 29979
+  },
+  "space-office.glb": {
+   "bytes": 151180,
+   "gz": 42106
+  },
+  "space-room-01.glb": {
+   "bytes": 129048,
+   "gz": 41445
+  },
+  "space-room-02.glb": {
+   "bytes": 168200,
+   "gz": 55237
+  },
+  "space-room-03.glb": {
+   "bytes": 587272,
+   "gz": 205415
+  },
+  "space-room-04.glb": {
+   "bytes": 388360,
+   "gz": 121809
+  },
+  "space-base-camp.glb": {
+   "bytes": 862116,
+   "gz": 303810
+  },
+  "hd/core.glb": {
+   "bytes": 3691848,
+   "gz": 3238624
+  },
+  "hd/space-lobby.glb": {
+   "bytes": 4296708,
+   "gz": 2213770
+  },
+  "hd/space-hall.glb": {
+   "bytes": 144640,
+   "gz": 56433
+  },
+  "hd/space-office.glb": {
+   "bytes": 260408,
+   "gz": 91562
+  },
+  "hd/space-room-01.glb": {
+   "bytes": 273888,
+   "gz": 107676
+  },
+  "hd/space-room-02.glb": {
+   "bytes": 345188,
+   "gz": 138578
+  },
+  "hd/space-room-03.glb": {
+   "bytes": 1258380,
+   "gz": 541909
+  },
+  "hd/space-room-04.glb": {
+   "bytes": 955296,
+   "gz": 387201
+  },
+  "hd/space-base-camp.glb": {
+   "bytes": 1805132,
+   "gz": 776662
+  },
+  "map.json": {
+   "bytes": 121628,
+   "gz": 20632
+  },
+  "light/shell.glb": {
+   "bytes": 3966160,
+   "gz": 829499
+  },
+  "light/probes.bin": {
+   "bytes": 1320120,
+   "gz": 746818
+  },
+  "light/look.bin": {
+   "bytes": 442368,
+   "gz": 93367
+  },
+  "light/light.jpg": {
+   "bytes": 441425
+  },
+  "light/meta.json": {
+   "bytes": 1179,
+   "gz": 364
+  },
+  "solid.bin": {
+   "bytes": 1711154,
+   "gz": 89459
+  },
+  "logo.svg": {
+   "bytes": 3588,
+   "gz": 1731
+  },
+  "font.woff2": {
+   "bytes": 443104
+  },
+  "made.json": {
+   "bytes": 60
+  }
+ },
+ "font_from": "fa49b90b89bbee97"
+}

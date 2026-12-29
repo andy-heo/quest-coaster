@@ -1,0 +1,5 @@
+{
+  "title": "Quest Coaster",
+  "staff": ["office", "storage"],
+  "tone": { "brighter": 0.3, "warmer": 0 }
+}
